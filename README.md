@@ -14,5 +14,9 @@ Costs:
 |Component|Price|
 |:-|:-|
 |Stock Kukiring G4 2024|2500PLN|
+|780mm handlebar|80PLN|
 |ESP32-WROOM + XIAO ESP32-S3|96PLN|
 |FSESC110100|521PLN|
+|Cables, connectors|57PLN|
+|Custom Lights module and display PCBs|230PLN|
+|Total|**~3480PLN**|
